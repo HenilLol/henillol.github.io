@@ -463,6 +463,34 @@
     .contact-item a { color: var(--accent); text-decoration: none; }
     .contact-item a:hover { text-decoration: underline; }
 
+    .social-links { margin-top: 1.5rem; }
+    .social-links-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+    }
+    .social-links-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .social-icon {
+      width: 42px; height: 42px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(0,173,181,0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      cursor: pointer;
+    }
+    a.social-icon:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 20px rgba(0,173,181,0.25);
+    }
+
     .contact-form { display: flex; flex-direction: column; gap: 1rem; }
     .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
@@ -732,7 +760,7 @@
         </div>
       </div>
     </div>
-    <P>I am still a newbie and learning the following skills.</P>
+    <p class="section-subtitle reveal" style="margin-top:1.5rem">Constantly leveling up — here's what I'm sharpening right now.</p>
     <div class="skill-tags reveal">
       <span class="skill-tag">Python</span>
       <span class="skill-tag">HTML</span>
@@ -748,7 +776,7 @@
 <section id="projects">
   <div class="section">
     <h2 class="section-title reveal">Projects</h2>
-    <p class="section-subtitle reveal">Things I've built and things I'm building</p>
+    <p class="section-subtitle reveal">A few things I've built along the way</p>
     <div class="projects-grid">
 
       <div class="project-card reveal">
@@ -773,20 +801,6 @@
         </a>
       </div>
 
-      <div class="project-card reveal">
-        <div class="project-emoji">🎲</div>
-        <h3>Number Guessing Game</h3>
-        <p>A fun Python number guessing game that sharpened my understanding of loops, conditionals, and user interaction.</p>
-        <span class="project-badge">Completed</span>
-      </div>
-
-      <div class="project-card reveal">
-        <div class="project-emoji">📚</div>
-        <h3>EduJarvis</h3>
-        <p>A multi-functional study buddy — solves doubts in chemistry, physics &amp; maths, tracks progress, manages attendance, and analyses marks. My biggest project yet.</p>
-        <span class="project-badge upcoming">Upcoming</span>
-      </div>
-
     </div>
   </div>
 </section>
@@ -807,11 +821,14 @@
             <a href="mailto:patelhenil1201@gmail.com">patelhenil1201@gmail.com</a>
           </div>
         </div>
-        <div class="contact-item">
-          <div class="icon">🐙</div>
-          <div>
-            <div style="font-size:0.8rem;color:var(--muted);margin-bottom:2px">GitHub</div>
-            <a href="https://github.com/henillol" target="_blank" rel="noopener">github.com/henillol</a>
+        <div class="social-links">
+          <div class="social-links-label">Find me on</div>
+          <div class="social-links-row">
+            <a class="social-icon" href="https://github.com/HenilLol" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">🐙</a>
+            <a class="social-icon" href="https://www.linkedin.com/in/henil-patel-4a8924421/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">💼</a>
+            <a class="social-icon" href="https://www.instagram.com/henillol/?hl=en" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">📸</a>
+            <a class="social-icon" href="http://www.youtube.com/@HenilLol_" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">▶️</a>
+            <span class="social-icon" aria-label="Discord" title="Discord: HenilLol">🎮</span>
           </div>
         </div>
       </div>
